@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-11-28
+
 ### Changed
 
 - Updated dependencies and build tooling: `irurueta-geometry` 1.6.2, Kotlin 2.4.21, Android Gradle Plugin 9.5.3,
@@ -179,7 +181,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   `InvalidMatrixException` for non-metric matrices.
 - `RotationGestureDetector` for two-finger rotation gestures.
 
-[Unreleased]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.0...HEAD
+[Unreleased]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.1...HEAD
+[1.3.1]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.0...1.3.1
 [1.3.0]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.7...1.3.0
 [1.2.7]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.6...1.2.7
 [1.2.6]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.5...1.2.6

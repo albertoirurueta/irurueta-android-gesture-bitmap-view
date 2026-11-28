@@ -2,6 +2,12 @@
 
 NOTE: This documentation was generated with the assistance of AI. Please report any inaccuracies.
 
+== 1.3.1
+
+* ♻️ Updated dependencies and build tooling: `irurueta-geometry` 1.6.2, Kotlin 2.4.21, Android Gradle Plugin 9.5.3,
+  Gradle 9.9.3 and Material 1.14.0, among others.
+* ♻️ The library is now compiled against Android API 37.1 (`compileSdk`). `minSdk` (26) is unchanged.
+
 == 1.3.0
 
 * ✨ Multi-resolution display of large images through the new `ImageSource` API (`ImageSources.fromResource`,
