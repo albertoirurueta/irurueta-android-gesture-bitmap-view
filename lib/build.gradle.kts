@@ -15,7 +15,11 @@ val libraryVersion = "1.4.0-SNAPSHOT"
 
 android {
     namespace = "com.irurueta.android.gesturebitmap"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         minSdk = 26
@@ -83,6 +87,11 @@ dokka {
         named("main") {
             includes.from("module.md")
         }
+        // Since Dokka 2.2 the "release" variant source set is documented by default and shares its
+        // source roots with "main", which fails Dokka's validity check. Only "main" is documented.
+        named("release") {
+            suppress.set(true)
+        }
     }
 }
 
@@ -103,7 +112,7 @@ sonar {
         property("sonar.sources", "src/main/java")
         property("sonar.exclusions", "**/*Test*/**,*.json,'**/*test*/**,**/.gradle/**,**/R.class")
 
-        val libraries = project.android.sdkDirectory.path + "/platforms/android-36/android.jar"
+        val libraries = project.android.sdkDirectory.path + "/platforms/android-37.1/android.jar"
         property("sonar.libraries", libraries)
         property("sonar.java.libraries", libraries)
         property("sonar.java.test.libraries", libraries)
