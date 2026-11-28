@@ -11,7 +11,7 @@ plugins {
     alias(libs.plugins.publish)
 }
 
-val libraryVersion = "1.3.1"
+val libraryVersion = "1.3.2-SNAPSHOT"
 
 android {
     namespace = "com.irurueta.android.gesturebitmap"
