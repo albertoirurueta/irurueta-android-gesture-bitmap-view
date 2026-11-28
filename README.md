@@ -27,9 +27,9 @@ rotation on the bitmap.
 | --- | --- |
 | Language | Kotlin 2.3.10 (JVM target 17) |
 | Build tool | Gradle 9.4.0 (Kotlin DSL) |
-| Latest release | `1.3.0` |
+| Latest release | `1.3.1` |
 | Platform | Android |
-| Min / compile SDK | `minSdk` 26 (Android 8.0) / `compileSdk` 36 |
+| Min / compile SDK | `minSdk` 26 (Android 8.0) / `compileSdk` 37.1 |
 | Kotlin / AGP | Kotlin 2.3.10 / Android Gradle Plugin 9.0.1 |
 | License | Apache License 2.0 |
 | CI | GitHub Actions: `develop` builds (tests, Lint, SonarCloud, docs, snapshot publish), releases (Maven Central publish and GitHub Pages docs) and weekly security scans |
@@ -60,7 +60,7 @@ Latest release:
 
 ```kotlin
 dependencies {
-    implementation("com.irurueta:irurueta-android-gesture-bitmap-view:1.3.0")
+    implementation("com.irurueta:irurueta-android-gesture-bitmap-view:1.3.1")
 }
 ```
 

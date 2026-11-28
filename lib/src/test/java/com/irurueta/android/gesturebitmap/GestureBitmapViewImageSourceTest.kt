@@ -31,6 +31,7 @@ import android.graphics.RectF
 import android.net.Uri
 import android.os.Bundle
 import android.os.Looper
+import android.os.ParcelFileDescriptor
 import android.widget.FrameLayout
 import androidx.core.graphics.drawable.toBitmap
 import androidx.test.core.app.ApplicationProvider
@@ -57,6 +58,7 @@ import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.unmockkStatic
 import java.io.File
+import java.io.FileDescriptor
 import java.io.InputStream
 import java.util.concurrent.Executor
 import kotlin.math.abs
@@ -769,6 +771,9 @@ class GestureBitmapViewImageSourceTest {
         mockkStatic(BitmapRegionDecoder::class)
         every { BitmapRegionDecoder.newInstance(any<InputStream>()) } returns decoder
         every { BitmapRegionDecoder.newInstance(any<InputStream>(), any()) } returns decoder
+        // URIs backed by a file are decoded from their file descriptor
+        every { BitmapRegionDecoder.newInstance(any<ParcelFileDescriptor>()) } returns decoder
+        every { BitmapRegionDecoder.newInstance(any<FileDescriptor>(), any()) } returns decoder
     }
 
     private fun idle() {

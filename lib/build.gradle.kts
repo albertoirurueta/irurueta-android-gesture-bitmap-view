@@ -11,11 +11,15 @@ plugins {
     alias(libs.plugins.publish)
 }
 
-val libraryVersion = "1.3.0"
+val libraryVersion = "1.3.1"
 
 android {
     namespace = "com.irurueta.android.gesturebitmap"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         minSdk = 26
@@ -83,6 +87,11 @@ dokka {
         named("main") {
             includes.from("module.md")
         }
+        // Since Dokka 2.2 the "release" variant source set is documented by default and shares its
+        // source roots with "main", which fails Dokka's validity check. Only "main" is documented.
+        named("release") {
+            suppress.set(true)
+        }
     }
 }
 
@@ -94,16 +103,16 @@ sonar {
         property("sonar.organization", "albertoirurueta-github")
         property("sonar.host.url", "https://sonarcloud.io")
 
-        property("sonar.tests", listOf("src/test/java", "src/androidTest/java"))
+        // source and test directories are not set here: the Sonar plugin computes them from the Android
+        // source sets and, since 7.x, adds them to any explicit value, which indexes files twice
         property("sonar.test.inclusions",
             listOf("**/*Test*/**", "src/androidTest/**", "src/test/**"))
         property("sonar.test.exclusions",
             listOf("**/*Test*/**", "src/androidTest/**", "src/test/**"))
         property("sonar.sourceEncoding", "UTF-8")
-        property("sonar.sources", "src/main/java")
         property("sonar.exclusions", "**/*Test*/**,*.json,'**/*test*/**,**/.gradle/**,**/R.class")
 
-        val libraries = project.android.sdkDirectory.path + "/platforms/android-36/android.jar"
+        val libraries = project.android.sdkDirectory.path + "/platforms/android-37.1/android.jar"
         property("sonar.libraries", libraries)
         property("sonar.java.libraries", libraries)
         property("sonar.java.test.libraries", libraries)

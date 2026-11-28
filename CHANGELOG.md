@@ -7,6 +7,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-11-28
+
+### Changed
+
+- Updated dependencies and build tooling: `irurueta-geometry` 1.6.2, Kotlin 2.4.21, Android Gradle Plugin 9.5.3,
+  Gradle 9.9.3, Material 1.14.0, Compose BOM 2026.11.01 (sample app), Dokka 2.3.0, Robolectric 4.18.1, MockK 1.14.12,
+  SonarQube plugin 7.6.0.18749 and Maven publish plugin 0.37.0.
+- The library is now compiled against Android API 37.1 (`compileSdk`). `minSdk` (26) is unchanged.
+
 ## [1.3.0] - 2026-11-18
 
 ### Added
@@ -172,7 +181,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   `InvalidMatrixException` for non-metric matrices.
 - `RotationGestureDetector` for two-finger rotation gestures.
 
-[Unreleased]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.0...HEAD
+[Unreleased]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.1...HEAD
+[1.3.1]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.3.0...1.3.1
 [1.3.0]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.7...1.3.0
 [1.2.7]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.6...1.2.7
 [1.2.6]: https://github.com/albertoirurueta/irurueta-android-gesture-bitmap-view/compare/1.2.5...1.2.6
